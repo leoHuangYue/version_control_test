@@ -53,5 +53,7 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# ignoredataset
 dataA.csv
 dataB.csv
